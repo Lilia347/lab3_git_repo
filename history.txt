@@ -1,0 +1,21 @@
+*   e51115e Merge branch 'feature2'
+|\  
+| * 8f358c8 feature2 change
+* | efa7fbd Изменение в feature2
+* |   7162c82 Merge branch 'feature1'
+|\ \  
+| * | af6fdd3 feature1 change
+| |/  
+* | 6f84dbe Изменение в feature2
+* | b8526a6 Изменение в feature1
+* | 73a63d5 Сохранена разница между последними двумя коммитами в diff.txt
+* | ff4e8f2 Добавлена строка 'первак' в secrets.txt на ветке backend_cuda
+* | 5414f96 Добавлена строка 'не первак' в secrets.txt
+* | 2f95443 Добавлена строка 'первак' в secrets.txt
+|/  
+* 4599ee0 add secrets.txt 5
+* 4e2a17a add secrets.txt 4
+* 4df07f6 add secrets.txt 3
+* ea7d10e add secrets.txt 2
+* 3782c12 add secrets.txt 1
+* 230bb04 init
